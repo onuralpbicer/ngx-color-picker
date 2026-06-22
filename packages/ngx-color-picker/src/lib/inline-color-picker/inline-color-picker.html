@@ -1,0 +1,8 @@
+<div [style.background-color]="'hsl(' + hsv().h + ' 100% 50%)'" class="sl">
+</div>
+
+<input (change)="handleHueChange($event.target.value)"
+       [value]="hsv().h" class="h" max="360" min="0" type="range"/>
+
+
+{{ hsv().h }}

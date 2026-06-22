@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { NgxColorPicker } from './ngx-color-picker';
+import { InlineColorPicker } from './inline-color-picker';
 
-describe('NgxColorPicker', () => {
-  let component: NgxColorPicker;
-  let fixture: ComponentFixture<NgxColorPicker>;
+describe('InlineColorPicker', () => {
+  let component: InlineColorPicker;
+  let fixture: ComponentFixture<InlineColorPicker>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [NgxColorPicker],
+      imports: [InlineColorPicker],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(NgxColorPicker);
+    fixture = TestBed.createComponent(InlineColorPicker);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

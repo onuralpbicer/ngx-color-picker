@@ -1,1 +1,1 @@
-export * from './lib/ngx-color-picker/ngx-color-picker';
+export * from './lib/inline-color-picker/inline-color-picker';

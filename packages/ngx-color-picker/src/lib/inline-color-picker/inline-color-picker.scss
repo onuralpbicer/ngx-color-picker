@@ -1,0 +1,58 @@
+:host {
+  outline: 1px solid rebeccapurple;
+  max-width: 320px; // todo maybe change
+
+  display: grid;
+  grid-template-areas:
+    "sl h";
+
+  grid-template-columns: auto 24px;
+
+  gap: .5rem;
+  padding: 1rem;
+}
+
+div.sl {
+  grid-area: sl;
+  aspect-ratio: 1;
+  position: relative;
+
+  &::after {
+    content: '';
+    background: linear-gradient(to top, black 0%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(to right, white 0%, rgba(255, 255, 255, 0) 100%);
+    inset: 0;
+    position: absolute;
+  }
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+  background: linear-gradient(0deg, red 0, #ff0 17%, #0f0 33%, #0ff 50%, #00f 67%, #f0f 83%, red);
+  position: relative;
+
+  &::-webkit-slider-thumb {
+    //-webkit-appearance: none;
+    //appearance: none;
+  }
+
+  &.h {
+    grid-area: h;
+    writing-mode: vertical-lr;
+    direction: rtl;
+
+    &::after {
+      content: '';
+      position: absolute;
+      //top: calc(360 - );
+      --offset: -4px;
+      left: var(--offset);
+      right: var(--offset);
+
+      height: 12px;
+      border: 2px solid black;
+    }
+  }
+}
