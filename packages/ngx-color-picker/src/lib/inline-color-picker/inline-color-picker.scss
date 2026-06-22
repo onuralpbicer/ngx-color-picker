@@ -34,8 +34,36 @@ input[type="range"] {
   position: relative;
 
   &::-webkit-slider-thumb {
-    //-webkit-appearance: none;
-    //appearance: none;
+    -webkit-appearance: none;
+    appearance: none;
+    border-radius: 3px;
+    background: white;
+    cursor: pointer;
+    margin-top: -5px;
+
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+    0 1px 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  &::-webkit-slider-runnable-track {
+    background: transparent;
+    border: 0;
+  }
+
+
+  &::-moz-range-track {
+    background: transparent;
+    border: 0;
+  }
+
+  &::-moz-range-thumb {
+    appearance: none;
+    border: 0;
+    border-radius: 3px;
+    background: white;
+    cursor: pointer;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+    0 1px 2px 4px rgba(0, 0, 0, 0.1);
   }
 
   &.h {
@@ -43,16 +71,14 @@ input[type="range"] {
     writing-mode: vertical-lr;
     direction: rtl;
 
-    &::after {
-      content: '';
-      position: absolute;
-      //top: calc(360 - );
-      --offset: -4px;
-      left: var(--offset);
-      right: var(--offset);
+    &::-webkit-slider-thumb {
+      height: 14px;
+      width: 32px;
+    }
 
-      height: 12px;
-      border: 2px solid black;
+    &::-moz-range-thumb {
+      height: 14px;
+      width: 32px;
     }
   }
 }
